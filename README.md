@@ -1,5 +1,7 @@
-> **Warning**
-> This repository is deprecated. See https://docs.owid.io/projects/etl/
+> [!WARNING]
+> **This repository is deprecated.**
+> Our data pipeline now lives in the [etl repository](https://github.com/owid/etl).
+> See the [ETL documentation](https://docs.owid.io/projects/etl/) to learn how it works.
 
 # Importers
 
