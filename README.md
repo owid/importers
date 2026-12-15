@@ -1,7 +1,13 @@
-> [!WARNING]
-> **This repository is deprecated.**
-> Our data pipeline now lives in the [etl repository](https://github.com/owid/etl).
-> See the [ETL documentation](https://docs.owid.io/projects/etl/) to learn how it works.
+> [!CAUTION]
+> ## This repository is deprecated and is no longer maintained
+>
+> **Where to find our current data pipeline:**
+> - Code: [github.com/owid/etl](https://github.com/owid/etl)
+> - Documentation: [docs.owid.io/projects/etl](https://docs.owid.io/projects/etl/)
+>
+> For programmatic access to any OWID dataset, see our [data access documentation](https://docs.owid.io/projects/etl/api/).
+
+---
 
 # Importers
 
