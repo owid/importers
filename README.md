@@ -1,5 +1,5 @@
 > [!CAUTION]
-> ## This repository is deprecated and is no longer maintained
+> ## This repository has been archived and is no longer maintained
 >
 > **Where to find our current data pipeline:**
 > - Code: [github.com/owid/etl](https://github.com/owid/etl)
